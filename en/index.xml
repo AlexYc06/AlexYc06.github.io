@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Alex&#39;s blog</title>
+        <link>http://localhost:1313/en/</link>
+        <description>Recent content on Alex&#39;s blog</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en</language>
+        <copyright>Alex Xu</copyright>
+        <lastBuildDate>Tue, 10 Feb 2026 17:14:31 +0800</lastBuildDate><atom:link href="http://localhost:1313/en/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>2026 Spring timetable</title>
+        <link>http://localhost:1313/en/p/2026-spring-timetable/</link>
+        <pubDate>Tue, 10 Feb 2026 17:14:31 +0800</pubDate>
+        
+        <guid>http://localhost:1313/en/p/2026-spring-timetable/</guid>
+        <description>&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/2026%E6%98%A5%E5%AD%A3%E8%AF%BE%E7%A8%8B%E8%A1%A8/2026spring.png&#34;
+	width=&#34;2090&#34;
+	height=&#34;887&#34;
+	srcset=&#34;http://localhost:1313/p/2026%E6%98%A5%E5%AD%A3%E8%AF%BE%E7%A8%8B%E8%A1%A8/2026spring_hu_8d08c904fc72fdf9.png 480w, http://localhost:1313/p/2026%E6%98%A5%E5%AD%A3%E8%AF%BE%E7%A8%8B%E8%A1%A8/2026spring_hu_ba996e0da519b809.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;2026 Spring timetable&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;235&#34;
+		data-flex-basis=&#34;565px&#34;
+	
+&gt;&lt;/p&gt;
+</description>
+        </item>
+        <item>
+        <title>About</title>
+        <link>http://localhost:1313/en/about/</link>
+        <pubDate>Mon, 09 Feb 2026 00:00:00 +0000</pubDate>
+        
+        <guid>http://localhost:1313/en/about/</guid>
+        <description>&lt;h2 id=&#34;profile&#34;&gt;Profile
+&lt;/h2&gt;&lt;p&gt;I am Alex Xu from Shanghai, China. Currently, I am a &lt;strong&gt;sophomore&lt;/strong&gt; majoring in &lt;strong&gt;Statistics&lt;/strong&gt; in the School of Mathematical Sciences at Tongji University.&lt;/p&gt;
+&lt;p&gt;I am studying undergraduate-level mathematics courses, and recently I have been reading &lt;em&gt;Complex Function Theory&lt;/em&gt; and &lt;em&gt;Introduction to Point-Set Topology&lt;/em&gt; .&lt;/p&gt;
+&lt;h2 id=&#34;besides-mathematics-i-am-also-keen-on&#34;&gt;Besides mathematics, I am also keen on:
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Artificial Intelligence&lt;/strong&gt;: I have participated in two AI projects, involving tasks like data labeling, coding, and model training. In my sophomore year, I took an introductory course on artificial intelligence algorithms.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mathematical Modeling&lt;/strong&gt;: I won the Shanghai Division First Prize in the CUMCM and recently participated in the MCM/ICM.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;my-hobbies-and-interests&#34;&gt;My Hobbies and Interests
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Games&lt;/strong&gt;: Roguelike, card games, board games, FPS, and Supercell games.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Music&lt;/strong&gt;: EDM, Western pop, ACG music, and classical music.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Anime.&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Competitive Sports&lt;/strong&gt;: Football.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;how-to-reach-me&#34;&gt;How to reach me
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;Personal email: &lt;a class=&#34;link&#34; href=&#34;mailto:Alex626xyc@outlook.com&#34; &gt;Alex626xyc@outlook.com&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;School email: &lt;a class=&#34;link&#34; href=&#34;mailto:2450353@tongji.edu.cn&#34; &gt;2450353@tongji.edu.cn&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+        </item>
+        <item>
+        <title>Hello World</title>
+        <link>http://localhost:1313/en/p/hello-world/</link>
+        <pubDate>Thu, 05 Feb 2026 18:59:44 +0800</pubDate>
+        
+        <guid>http://localhost:1313/en/p/hello-world/</guid>
+        <description>&lt;h2 id=&#34;hello-world&#34;&gt;Hello world！
+&lt;/h2&gt;&lt;p&gt;I love $\TeX$, $\TeX$ loves me~&lt;/p&gt;
+</description>
+        </item>
+        <item>
+        <title>Archives</title>
+        <link>http://localhost:1313/en/archives/</link>
+        <pubDate>Tue, 28 May 2019 00:00:00 +0000</pubDate>
+        
+        <guid>http://localhost:1313/en/archives/</guid>
+        <description></description>
+        </item>
+        <item>
+        <title>Links</title>
+        <link>http://localhost:1313/en/links/</link>
+        <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+        
+        <guid>http://localhost:1313/en/links/</guid>
+        <description>&lt;p&gt;If you are interested in applying for a link exchange, feel free to reach out to me. Please provide the following information:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A link to your personal homepage&lt;/li&gt;
+&lt;li&gt;Your nickname and avatar&lt;/li&gt;
+&lt;li&gt;A brief self-introduction, which can be a sentence or two or a set of tags&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Please ensure that your homepage contains no personal sensitive information and no inappropriate content.&lt;br&gt;
+For contact details, please refer to the &amp;ldquo;About&amp;rdquo; section.&lt;/p&gt;
+</description>
+        </item>
+        <item>
+        <title>Search</title>
+        <link>http://localhost:1313/en/search/</link>
+        <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+        
+        <guid>http://localhost:1313/en/search/</guid>
+        <description></description>
+        </item>
+        
+    </channel>
+</rss>

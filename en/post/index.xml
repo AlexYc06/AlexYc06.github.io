@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Posts on Alex&#39;s blog</title>
+        <link>http://localhost:1313/en/post/</link>
+        <description>Recent content in Posts on Alex&#39;s blog</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>en</language>
+        <copyright>Alex Xu</copyright>
+        <lastBuildDate>Tue, 10 Feb 2026 17:14:31 +0800</lastBuildDate><atom:link href="http://localhost:1313/en/post/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>2026 Spring timetable</title>
+        <link>http://localhost:1313/en/p/2026-spring-timetable/</link>
+        <pubDate>Tue, 10 Feb 2026 17:14:31 +0800</pubDate>
+        
+        <guid>http://localhost:1313/en/p/2026-spring-timetable/</guid>
+        <description>&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/2026%E6%98%A5%E5%AD%A3%E8%AF%BE%E7%A8%8B%E8%A1%A8/2026spring.png&#34;
+	width=&#34;2090&#34;
+	height=&#34;887&#34;
+	srcset=&#34;http://localhost:1313/p/2026%E6%98%A5%E5%AD%A3%E8%AF%BE%E7%A8%8B%E8%A1%A8/2026spring_hu_8d08c904fc72fdf9.png 480w, http://localhost:1313/p/2026%E6%98%A5%E5%AD%A3%E8%AF%BE%E7%A8%8B%E8%A1%A8/2026spring_hu_ba996e0da519b809.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;2026 Spring timetable&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;235&#34;
+		data-flex-basis=&#34;565px&#34;
+	
+&gt;&lt;/p&gt;
+</description>
+        </item>
+        <item>
+        <title>Hello World</title>
+        <link>http://localhost:1313/en/p/hello-world/</link>
+        <pubDate>Thu, 05 Feb 2026 18:59:44 +0800</pubDate>
+        
+        <guid>http://localhost:1313/en/p/hello-world/</guid>
+        <description>&lt;h2 id=&#34;hello-world&#34;&gt;Hello world！
+&lt;/h2&gt;&lt;p&gt;I love $\TeX$, $\TeX$ loves me~&lt;/p&gt;
+</description>
+        </item>
+        
+    </channel>
+</rss>
