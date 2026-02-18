@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>数学建模 on Alex Xu的博客</title>
+        <link>https://alexyc06.github.io/categories/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1/</link>
+        <description>Recent content in 数学建模 on Alex Xu的博客</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <copyright>Alex Xu</copyright>
+        <lastBuildDate>Tue, 17 Feb 2026 12:16:11 +0800</lastBuildDate><atom:link href="https://alexyc06.github.io/categories/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>2026美国大学生数学建模竞赛经验贴</title>
+        <link>https://alexyc06.github.io/p/2026%E7%BE%8E%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9B%E7%BB%8F%E9%AA%8C%E8%B4%B4/</link>
+        <pubDate>Tue, 17 Feb 2026 12:16:11 +0800</pubDate>
+        
+        <guid>https://alexyc06.github.io/p/2026%E7%BE%8E%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9B%E7%BB%8F%E9%AA%8C%E8%B4%B4/</guid>
+        <description>&lt;p&gt;这是我的博客的第一篇正式帖子，用以记录2026.2.3结束的美赛中，从我的视角出发的真实经历。&lt;br&gt;
+作为经验贴，本文记录了我们的思考过程，能够为我之后的建模工作提供方法与借鉴，也能为有意参加此类活动的读者提供参考。&lt;/p&gt;
+&lt;h2 id=&#34;竞赛之前&#34;&gt;竞赛之前
+&lt;/h2&gt;&lt;h3 id=&#34;组队&#34;&gt;组队
+&lt;/h3&gt;&lt;p&gt;在美赛之前，我已经参加了国赛，获得了上海赛区一等奖。&lt;strong&gt;特别感谢两位队友（xqs，gyr）的辛勤付出，你们思维水平高、工作细致、态度认真，若是没有你们，我不可能初次比赛就得到如此成就！&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;但是，两位队友决定不再参与美赛，不过这个奖项立刻发挥了作用：帮我找到了不错的队友。我们学校的竞赛教师把获奖名单发到群里之后，很快就有我认识的同学带着一个队友联系我，我们一拍即合，准备踏上美赛征途。&lt;/p&gt;
+&lt;p&gt;在此介绍两位队友：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;zyb&lt;/strong&gt;，应数专业，CS2天才，谷歌Gemini享受者，$\LaTeX$ 写作高手&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;gjf&lt;/strong&gt;，物理专业，高绩点大佬，少女乐队大手子，精通物理建模&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;建模知识学习&#34;&gt;建模知识学习
+&lt;/h3&gt;&lt;p&gt;在国赛的准备阶段，我尝试过学习一些简单的理论知识，具体来说，使用了高教社的《数学模型》和胡运权主编的《运筹学教程》。但事实上，要在竞赛中得到好成绩，理论知识只能作大方向上的指导。&lt;/p&gt;
+&lt;p&gt;我认为最有用的学习，是&lt;strong&gt;阅读往年赛题，熟悉题型，并观察优秀论文的行文思路、细节处理&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;国赛和美赛有很多区别，例如：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;美赛往往需要自己收集数据，国赛则提供了数据&lt;/li&gt;
+&lt;li&gt;美赛最终只需提交论文，国赛还需提交具体的数值结果&lt;/li&gt;
+&lt;li&gt;美赛的题型更开放，国赛的要求更明确&lt;/li&gt;
+&lt;li&gt;美赛比国赛多一天，需要制定不同的时间安排&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;其实不用提前学太多东西，只需要吃好睡好就行，比赛中才是真正学东西的时候。&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;竞赛中&#34;&gt;竞赛中
+&lt;/h2&gt;&lt;p&gt;本次比赛中，我们在zyb的寝室进行线下交流。虽然线上会议也可以保证沟通效率，但面基还是更有约束力，换言之，有比较活跃的氛围。&lt;/p&gt;
+&lt;p&gt;时间安排不需要很紧张，我们四天保持着 9:00 ~ 24:00 的规律作息，同时有 2 小时的午休和 1.5 小时的晚休，这确保了良好的精神状态。（gjf甚至还抽出时间干了四次家教）&lt;/p&gt;
+&lt;h3 id=&#34;选题&#34;&gt;选题
+&lt;/h3&gt;&lt;p&gt;美赛的MCM部分，有三类问题：continuous（连续），discrete（离散）和 data insight（数据分析），且往往具有深厚的物理背景。由于我们才大二，没有系统地学过数理统计课程，于是决定从A题、B题中选择一个。&lt;/p&gt;
+&lt;p&gt;今年的A题和B题都似曾相识，手机电池建模似乎是生活中常见的问题，宇宙电梯也曾经出现在物理竞赛、结构竞赛中。我们最终选择了A题，因为电池只涉及一些电路、热力学的物理建模，而宇宙电梯有一些新颖的名词与概念，在表述上可能更为困难。&lt;/p&gt;
+&lt;h3 id=&#34;解题&#34;&gt;解题
+&lt;/h3&gt;&lt;p&gt;要想解题，得仔细读懂题目的涵义。现将原题中的具体要求作部分展示。（不必全部阅读）&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Requirements:&lt;/strong&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Continuous-Time Model:&lt;/strong&gt; Develop a model to represent the state of charge using a continuous-time equation or system of equations. You may want to begin with the simplest reasonable description of battery drain and then extend it to incorporate additional contributors such as screen usage, processor load, network connections, GPS usage, and other background tasks.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Time-to-Empty predictions:&lt;/strong&gt; Use your model to compute or approximate the time-to-empty under various initial charge levels and usage scenarios. Compare predictions to observed or plausible behavior, quantify uncertainty, and identify where the model performs well or poorly.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;Show how your model explains differences in these outcomes and identify the specific drivers of rapid battery drain in each case.&lt;/li&gt;
+&lt;li&gt;Which activities or conditions produce the greatest reductions in battery life? Which ones change the model surprisingly little?&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol start=&#34;3&#34;&gt;
+&lt;li&gt;&lt;strong&gt;Sensitivity and Assumptions:&lt;/strong&gt; Examine how your predictions vary after making changes in your modeling assumptions, parameter values, and fluctuations in usage patterns.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Recommendations:&lt;/strong&gt; Translate your findings into practical recommendations for a cellphone user. For example, which user behaviors—such as reducing brightness, disabling background tasks, or switching network modes—yield the largest improvements in battery life? How might an operating system implement more effective power-saving strategies based on insights from your model? Consider how battery aging reduces effective capacity or how your modeling framework could generalize to other portable devices.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;可以看到，题目里包含了大量的信息，我们应该&lt;strong&gt;如何转化、如何取舍？这是最核心的问题。&lt;/strong&gt;&lt;/p&gt;
+&lt;h4 id=&#34;第一问&#34;&gt;第一问
+&lt;/h4&gt;&lt;p&gt;第一问要求我们对 SOC-t 关系进行建模。题目中已经提到了大量的软硬件因素，即&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;screen usage, processor load, network connections, GPS usage, and other background tasks&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;但是真的有必要对所有因素进行细致的讨论吗？&lt;/strong&gt; 手机里有很多运行的软硬件，包括前台、后台、定位模块、网络模块、屏幕模块等，而这些因素共同影响总荷载。换言之，所谓总功耗只是数个软硬件的&lt;strong&gt;平凡&lt;/strong&gt;叠加，我们只需要简单比较不同种类的应用场景的影响大小即可。&lt;/p&gt;
+&lt;p&gt;真正&lt;strong&gt;不平凡&lt;/strong&gt;的问题来自于&lt;strong&gt;电池电路的物理化学结构&lt;/strong&gt;。我们知道，如果环境温度过低，手机开不了机；如果手机因为长时间使用而发烫，CPU 会降频；手机用久了，电池会老化。这些才是真正需要细致讨论的问题。&lt;/p&gt;
+&lt;h4 id=&#34;第二问&#34;&gt;第二问
+&lt;/h4&gt;&lt;p&gt;要对使用时间（time-to-empty）做预测，就不得不通过编程搞&lt;strong&gt;数值模拟&lt;/strong&gt;了。我们找了一群手机测评博主，只能得到一点不太可靠的参考；找了很久数据，最后终于有一点能凑合着用。可以说，编程不是这个问题的核心，&lt;strong&gt;搜集、清洗数据&lt;/strong&gt;才是。&lt;/p&gt;
+&lt;p&gt;不得不提的是，&lt;strong&gt;目前的 Gemini 已经具备不错的检索能力了&lt;/strong&gt;，gjf从这个渠道获得了相当一部分数据和参考文献。&lt;/p&gt;
+&lt;p&gt;在跑出符合常识的结果后，这个问题还&lt;strong&gt;没有结束&lt;/strong&gt;。我们要用这些预测数据做具体的分析：模型评价、因素重要性排序。只有插入大量的语言描述，才算真正完成了第二问。&lt;/p&gt;
+&lt;h4 id=&#34;第三问&#34;&gt;第三问
+&lt;/h4&gt;&lt;p&gt;典中典之敏感度分析，原题都懒得解释，意思意思，走个流程得了。数学上称之为求偏导，美赛里称之为画柱子。不过我们认为 Gemini 提出的热力图更高级，于是采纳。&lt;/p&gt;
+&lt;h4 id=&#34;第四问&#34;&gt;第四问
+&lt;/h4&gt;&lt;p&gt;这一问完全是美赛的风格，他们往往会在问题中加入一些开放的、&lt;strong&gt;贴近实际应用&lt;/strong&gt;的写作，诸如倡议书、项目方案等。这一问要求我们为用户提使用建议，为操作系统提优化建议，我们需要把前面得出的结论转化成可阅读、可操作的内容。&lt;/p&gt;
+&lt;p&gt;幸运的是，我在 IEEE Access 上找到了一篇长达 60 页的综述，其对手机耗电原因做了极全面的调查，并给出了大量的具体方法。这篇文章给我们提供了很多的观点。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;论文标题：&lt;em&gt;Power Consumption Analysis, Measurement, Management, and Issues: A State-of-the-Art Review of Smartphone Battery and Energy Usage&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h3 id=&#34;论文撰写&#34;&gt;论文撰写
+&lt;/h3&gt;&lt;p&gt;美赛的全称实为“&lt;strong&gt;美术大赛&lt;/strong&gt;”，美工水平占论文评价的很大一部分，漂亮的插图、图表必不可少。尽管我们做的图都比较常规，但应当能做到“直观展现真实涵义”。&lt;/p&gt;
+&lt;p&gt;展示部分图片如下（不一定出现在最终论文中）：&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://alexyc06.github.io/p/2026%E7%BE%8E%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9B%E7%BB%8F%E9%AA%8C%E8%B4%B4/sensitivity.jpg&#34;
+	width=&#34;2560&#34;
+	height=&#34;1420&#34;
+	srcset=&#34;https://alexyc06.github.io/p/2026%E7%BE%8E%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9B%E7%BB%8F%E9%AA%8C%E8%B4%B4/sensitivity_hu_908b6b413caffe2e.jpg 480w, https://alexyc06.github.io/p/2026%E7%BE%8E%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9B%E7%BB%8F%E9%AA%8C%E8%B4%B4/sensitivity_hu_9a5d0e617844dcdb.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;敏感度&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;180&#34;
+		data-flex-basis=&#34;432px&#34;
+	
+&gt;
+&lt;img src=&#34;https://alexyc06.github.io/p/2026%E7%BE%8E%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9B%E7%BB%8F%E9%AA%8C%E8%B4%B4/aging.jpg&#34;
+	width=&#34;1000&#34;
+	height=&#34;600&#34;
+	srcset=&#34;https://alexyc06.github.io/p/2026%E7%BE%8E%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9B%E7%BB%8F%E9%AA%8C%E8%B4%B4/aging_hu_15810769f00de7ac.jpg 480w, https://alexyc06.github.io/p/2026%E7%BE%8E%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%AB%9E%E8%B5%9B%E7%BB%8F%E9%AA%8C%E8%B4%B4/aging_hu_47de287ab6171b69.jpg 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+		alt=&#34;循环老化&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;166&#34;
+		data-flex-basis=&#34;400px&#34;
+	
+&gt;&lt;/p&gt;
+&lt;p&gt;除了图片，美赛还很注重排版是否优美。由于zyb先前在网上找到了一个&lt;strong&gt;美赛 $\LaTeX$ 宏包&lt;/strong&gt;并配置了环境，他在后期成为了论文写作的主力军。&lt;/p&gt;
+&lt;p&gt;遗憾的是，由于我们都不太懂 Git 和 GitHub，不能对一个 $\TeX$ 文档进行协同编辑，只能对着zyb的电脑指手画脚。要是以后学会了 &lt;code&gt;pull&lt;/code&gt;、&lt;code&gt;push&lt;/code&gt; 和 &lt;code&gt;merge&lt;/code&gt;，肯定得大力推行。&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;后日谈&#34;&gt;后日谈
+&lt;/h2&gt;&lt;p&gt;还没出成绩……&lt;/p&gt;
+</description>
+        </item>
+        
+    </channel>
+</rss>

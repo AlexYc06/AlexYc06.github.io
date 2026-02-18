@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Pages on Alex Xu的博客</title>
-        <link>http://localhost:1313/page/</link>
+        <link>https://alexyc06.github.io/page/</link>
         <description>Recent content in Pages on Alex Xu的博客</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-cn</language>
         <copyright>Alex Xu</copyright>
-        <lastBuildDate>Tue, 10 Feb 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/page/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Tue, 10 Feb 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://alexyc06.github.io/page/index.xml" rel="self" type="application/rss+xml" /><item>
         <title>关于</title>
-        <link>http://localhost:1313/%E5%85%B3%E4%BA%8E/</link>
+        <link>https://alexyc06.github.io/%E5%85%B3%E4%BA%8E/</link>
         <pubDate>Mon, 09 Feb 2026 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/%E5%85%B3%E4%BA%8E/</guid>
+        <guid>https://alexyc06.github.io/%E5%85%B3%E4%BA%8E/</guid>
         <description>&lt;h2 id=&#34;基本信息&#34;&gt;基本信息
 &lt;/h2&gt;&lt;p&gt;我是 Alex Xu，来自中国上海，目前是一名大二学生，就读于同济大学数学科学学院，统计学专业.&lt;/p&gt;
 &lt;p&gt;我正在学习本科阶段的数学课程，最近在看《复变函数论》(钟玉泉编)、《点集拓扑初步》(黄兆镇 孙晟昊编).&lt;/p&gt;
@@ -25,7 +25,7 @@
 &lt;/h2&gt;&lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;游戏&lt;/strong&gt;：Roguelike，卡牌对战，棋牌，FPS，Supercell手游.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;音乐&lt;/strong&gt;：EDM，欧美流行，ACG，古典.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;动漫&lt;/strong&gt;：(纯爱党).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;动漫.&lt;/strong&gt;&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;竞技体育&lt;/strong&gt;：足球.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&#34;联系方式&#34;&gt;联系方式
@@ -38,30 +38,29 @@
         </item>
         <item>
         <title>分类</title>
-        <link>http://localhost:1313/archives/</link>
+        <link>https://alexyc06.github.io/archives/</link>
         <pubDate>Tue, 28 May 2019 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/archives/</guid>
+        <guid>https://alexyc06.github.io/archives/</guid>
         <description></description>
         </item>
         <item>
         <title>搜索</title>
-        <link>http://localhost:1313/search/</link>
+        <link>https://alexyc06.github.io/search/</link>
         <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/search/</guid>
+        <guid>https://alexyc06.github.io/search/</guid>
         <description></description>
         </item>
         <item>
         <title>友链</title>
-        <link>http://localhost:1313/%E5%8F%8B%E9%93%BE/</link>
+        <link>https://alexyc06.github.io/%E5%8F%8B%E9%93%BE/</link>
         <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/%E5%8F%8B%E9%93%BE/</guid>
+        <guid>https://alexyc06.github.io/%E5%8F%8B%E9%93%BE/</guid>
         <description>&lt;p&gt;若有意申请友链，可随时与我沟通，请提供如下信息：&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;你的个人主页的链接&lt;/li&gt;
-&lt;li&gt;你的昵称与头像&lt;/li&gt;
+&lt;li&gt;你的昵称与头像，以及个人主页的链接&lt;/li&gt;
 &lt;li&gt;一个简短的自我介绍，可以是一两句话，也可以是多个标签&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;请确保你的主页不含个人敏感信息，无不良内容. 联系方式详见&amp;quot;关于&amp;quot;一栏.&lt;/p&gt;

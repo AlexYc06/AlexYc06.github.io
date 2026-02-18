@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Alex&#39;s blog</title>
-        <link>http://localhost:1313/en/</link>
+        <link>https://alexyc06.github.io/en/</link>
         <description>Recent content on Alex&#39;s blog</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>en</language>
         <copyright>Alex Xu</copyright>
-        <lastBuildDate>Tue, 10 Feb 2026 17:14:31 +0800</lastBuildDate><atom:link href="http://localhost:1313/en/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Tue, 10 Feb 2026 17:14:31 +0800</lastBuildDate><atom:link href="https://alexyc06.github.io/en/index.xml" rel="self" type="application/rss+xml" /><item>
         <title>2026 Spring timetable</title>
-        <link>http://localhost:1313/en/p/2026-spring-timetable/</link>
+        <link>https://alexyc06.github.io/en/p/2026-spring-timetable/</link>
         <pubDate>Tue, 10 Feb 2026 17:14:31 +0800</pubDate>
         
-        <guid>http://localhost:1313/en/p/2026-spring-timetable/</guid>
-        <description>&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/2026%E6%98%A5%E5%AD%A3%E8%AF%BE%E7%A8%8B%E8%A1%A8/2026spring.png&#34;
+        <guid>https://alexyc06.github.io/en/p/2026-spring-timetable/</guid>
+        <description>&lt;p&gt;&lt;img src=&#34;https://alexyc06.github.io/p/2026%E6%98%A5%E5%AD%A3%E8%AF%BE%E7%A8%8B%E8%A1%A8/2026spring.png&#34;
 	width=&#34;2090&#34;
 	height=&#34;887&#34;
-	srcset=&#34;http://localhost:1313/p/2026%E6%98%A5%E5%AD%A3%E8%AF%BE%E7%A8%8B%E8%A1%A8/2026spring_hu_8d08c904fc72fdf9.png 480w, http://localhost:1313/p/2026%E6%98%A5%E5%AD%A3%E8%AF%BE%E7%A8%8B%E8%A1%A8/2026spring_hu_ba996e0da519b809.png 1024w&#34;
+	srcset=&#34;https://alexyc06.github.io/p/2026%E6%98%A5%E5%AD%A3%E8%AF%BE%E7%A8%8B%E8%A1%A8/2026spring_hu_8d08c904fc72fdf9.png 480w, https://alexyc06.github.io/p/2026%E6%98%A5%E5%AD%A3%E8%AF%BE%E7%A8%8B%E8%A1%A8/2026spring_hu_ba996e0da519b809.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;2026 Spring timetable&#34;
@@ -31,10 +31,10 @@
         </item>
         <item>
         <title>About</title>
-        <link>http://localhost:1313/en/about/</link>
+        <link>https://alexyc06.github.io/en/about/</link>
         <pubDate>Mon, 09 Feb 2026 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/en/about/</guid>
+        <guid>https://alexyc06.github.io/en/about/</guid>
         <description>&lt;h2 id=&#34;profile&#34;&gt;Profile
 &lt;/h2&gt;&lt;p&gt;I am Alex Xu from Shanghai, China. Currently, I am a &lt;strong&gt;sophomore&lt;/strong&gt; majoring in &lt;strong&gt;Statistics&lt;/strong&gt; in the School of Mathematical Sciences at Tongji University.&lt;/p&gt;
 &lt;p&gt;I am studying undergraduate-level mathematics courses, and recently I have been reading &lt;em&gt;Complex Function Theory&lt;/em&gt; and &lt;em&gt;Introduction to Point-Set Topology&lt;/em&gt; .&lt;/p&gt;
@@ -59,28 +59,28 @@
         </item>
         <item>
         <title>Hello World</title>
-        <link>http://localhost:1313/en/p/hello-world/</link>
+        <link>https://alexyc06.github.io/en/p/hello-world/</link>
         <pubDate>Thu, 05 Feb 2026 18:59:44 +0800</pubDate>
         
-        <guid>http://localhost:1313/en/p/hello-world/</guid>
+        <guid>https://alexyc06.github.io/en/p/hello-world/</guid>
         <description>&lt;h2 id=&#34;hello-world&#34;&gt;Hello world！
 &lt;/h2&gt;&lt;p&gt;I love $\TeX$, $\TeX$ loves me~&lt;/p&gt;
 </description>
         </item>
         <item>
         <title>Archives</title>
-        <link>http://localhost:1313/en/archives/</link>
+        <link>https://alexyc06.github.io/en/archives/</link>
         <pubDate>Tue, 28 May 2019 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/en/archives/</guid>
+        <guid>https://alexyc06.github.io/en/archives/</guid>
         <description></description>
         </item>
         <item>
         <title>Links</title>
-        <link>http://localhost:1313/en/links/</link>
+        <link>https://alexyc06.github.io/en/links/</link>
         <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/en/links/</guid>
+        <guid>https://alexyc06.github.io/en/links/</guid>
         <description>&lt;p&gt;If you are interested in applying for a link exchange, feel free to reach out to me. Please provide the following information:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;A link to your personal homepage&lt;/li&gt;
@@ -93,10 +93,10 @@ For contact details, please refer to the &amp;ldquo;About&amp;rdquo; section.&lt
         </item>
         <item>
         <title>Search</title>
-        <link>http://localhost:1313/en/search/</link>
+        <link>https://alexyc06.github.io/en/search/</link>
         <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/en/search/</guid>
+        <guid>https://alexyc06.github.io/en/search/</guid>
         <description></description>
         </item>
         
